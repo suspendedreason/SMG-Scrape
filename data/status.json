@@ -1,0 +1,170 @@
+{
+  "130": {
+    "users": {
+      "SuperMechaGodzilla": {
+        "history": [
+          {
+            "current_phase": "done",
+            "forumid": "130",
+            "threads_source_file": "out/forum_130_thread_ids_complete.txt",
+            "target_username": "SuperMechaGodzilla",
+            "target_user_id": null,
+            "threads_total": 9781,
+            "threads_completed": 9781,
+            "current_thread_index": null,
+            "current_thread_id": null,
+            "last_completed_thread_index": 9781,
+            "last_completed_thread_id": "4106445",
+            "pages_scanned_total": 321298,
+            "supermechagodzilla_posts_found": 1047,
+            "auth_method": "cookie",
+            "posts_output_json": "out/forum_130_smg_posts.json",
+            "posts_output_by_subject_json": "out/forum_130_smg_posts_by_subject.json",
+            "posts_output_markdown": "out/forum_130_smg_posts_by_subject.md",
+            "updated_utc": "2026-03-04T15:57:51.618447+00:00",
+            "posts_found": 1047,
+            "source": "legacy_migration",
+            "user": "SuperMechaGodzilla",
+            "user_id": "118075"
+          }
+        ],
+        "latest": {
+          "current_phase": "done",
+          "forumid": "130",
+          "threads_source_file": "out/forum_130_thread_ids_complete.txt",
+          "target_username": "SuperMechaGodzilla",
+          "target_user_id": null,
+          "threads_total": 9781,
+          "threads_completed": 9781,
+          "current_thread_index": null,
+          "current_thread_id": null,
+          "last_completed_thread_index": 9781,
+          "last_completed_thread_id": "4106445",
+          "pages_scanned_total": 321298,
+          "supermechagodzilla_posts_found": 1047,
+          "auth_method": "cookie",
+          "posts_output_json": "out/forum_130_smg_posts.json",
+          "posts_output_by_subject_json": "out/forum_130_smg_posts_by_subject.json",
+          "posts_output_markdown": "out/forum_130_smg_posts_by_subject.md",
+          "updated_utc": "2026-03-04T15:57:51.618447+00:00",
+          "posts_found": 1047,
+          "source": "legacy_migration",
+          "user": "SuperMechaGodzilla",
+          "user_id": "118075"
+        }
+      }
+    },
+    "updated_utc": "2026-03-04T15:57:51.618450+00:00"
+  },
+  "updated_utc": "2026-03-04T15:57:52.309136+00:00",
+  "144": {
+    "users": {
+      "SuperMechaGodzilla": {
+        "history": [
+          {
+            "current_phase": "done",
+            "forumid": "144",
+            "threads_source_file": "out/forum_144_thread_ids_complete.txt",
+            "target_username": "SuperMechaGodzilla",
+            "target_user_id": "118075",
+            "threads_total": 5292,
+            "threads_completed": 5292,
+            "current_thread_index": null,
+            "current_thread_id": null,
+            "last_completed_thread_index": 5292,
+            "last_completed_thread_id": "4103429",
+            "pages_scanned_total": 137428,
+            "supermechagodzilla_posts_found": 308,
+            "auth_method": "cookie",
+            "posts_output_json": "out/forum_144_smg_posts.json",
+            "posts_output_by_subject_json": "out/forum_144_smg_posts_by_subject.json",
+            "posts_output_markdown": "out/forum_144_smg_posts_by_subject.md",
+            "updated_utc": "2026-03-04T15:57:51.632486+00:00",
+            "posts_found": 308,
+            "source": "legacy_migration",
+            "user": "SuperMechaGodzilla",
+            "user_id": "118075"
+          }
+        ],
+        "latest": {
+          "current_phase": "done",
+          "forumid": "144",
+          "threads_source_file": "out/forum_144_thread_ids_complete.txt",
+          "target_username": "SuperMechaGodzilla",
+          "target_user_id": "118075",
+          "threads_total": 5292,
+          "threads_completed": 5292,
+          "current_thread_index": null,
+          "current_thread_id": null,
+          "last_completed_thread_index": 5292,
+          "last_completed_thread_id": "4103429",
+          "pages_scanned_total": 137428,
+          "supermechagodzilla_posts_found": 308,
+          "auth_method": "cookie",
+          "posts_output_json": "out/forum_144_smg_posts.json",
+          "posts_output_by_subject_json": "out/forum_144_smg_posts_by_subject.json",
+          "posts_output_markdown": "out/forum_144_smg_posts_by_subject.md",
+          "updated_utc": "2026-03-04T15:57:51.632486+00:00",
+          "posts_found": 308,
+          "source": "legacy_migration",
+          "user": "SuperMechaGodzilla",
+          "user_id": "118075"
+        }
+      }
+    },
+    "updated_utc": "2026-03-04T15:57:51.632488+00:00"
+  },
+  "151": {
+    "users": {
+      "SuperMechaGodzilla": {
+        "history": [
+          {
+            "current_phase": "error",
+            "forumid": "151",
+            "threads_source_file": "out/forum_151_thread_ids.txt",
+            "target_username": "SuperMechaGodzilla",
+            "target_user_id": null,
+            "threads_total": 8940,
+            "threads_completed": 3259,
+            "current_thread_index": 3260,
+            "current_thread_id": "1970092",
+            "last_completed_thread_index": 3259,
+            "last_completed_thread_id": "1969971",
+            "pages_scanned_total": 8768,
+            "supermechagodzilla_posts_found": 23686,
+            "last_error_message": "thread 1970092 page 1 request failed attempt 3: HTTPSConnectionPool(host='forums.somethingawful.com', port=443): Max retries exceeded with url: /showthread.php?threadid=1970092&pagenumber=1 (Caused by NameResolutionError(\"HTTPSConnection(host='forums.somethingawful.com', port=443): Failed to resolve 'forums.somethingawful.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
+            "auth_method": "cookie",
+            "updated_utc": "2026-03-04T15:57:52.309133+00:00",
+            "posts_found": 23686,
+            "source": "legacy_migration",
+            "user": "SuperMechaGodzilla",
+            "user_id": "118075"
+          }
+        ],
+        "latest": {
+          "current_phase": "error",
+          "forumid": "151",
+          "threads_source_file": "out/forum_151_thread_ids.txt",
+          "target_username": "SuperMechaGodzilla",
+          "target_user_id": null,
+          "threads_total": 8940,
+          "threads_completed": 3259,
+          "current_thread_index": 3260,
+          "current_thread_id": "1970092",
+          "last_completed_thread_index": 3259,
+          "last_completed_thread_id": "1969971",
+          "pages_scanned_total": 8768,
+          "supermechagodzilla_posts_found": 23686,
+          "last_error_message": "thread 1970092 page 1 request failed attempt 3: HTTPSConnectionPool(host='forums.somethingawful.com', port=443): Max retries exceeded with url: /showthread.php?threadid=1970092&pagenumber=1 (Caused by NameResolutionError(\"HTTPSConnection(host='forums.somethingawful.com', port=443): Failed to resolve 'forums.somethingawful.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
+          "auth_method": "cookie",
+          "updated_utc": "2026-03-04T15:57:52.309133+00:00",
+          "posts_found": 23686,
+          "source": "legacy_migration",
+          "user": "SuperMechaGodzilla",
+          "user_id": "118075"
+        }
+      }
+    },
+    "updated_utc": "2026-03-04T15:57:52.309135+00:00"
+  }
+}

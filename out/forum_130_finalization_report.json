@@ -1,0 +1,22 @@
+{
+  "phase": "done",
+  "forumid": "130",
+  "thread_ids": {
+    "base_ids_total_before": 0,
+    "all_discovered_ids_total": 9781,
+    "new_ids_total": 9781,
+    "complete_ids_total": 9781,
+    "complete_ids_file": "out/forum_130_thread_ids_complete.txt",
+    "complete_ids_json": "out/forum_130_thread_ids_complete.json",
+    "promoted_complete_to_base": false,
+    "base_ids_file": "out/forum_130_thread_ids.txt"
+  },
+  "posts": {
+    "input_total": 0,
+    "deduped_total": 0,
+    "posts_file": "out/forum_130_smg_posts.json",
+    "posts_by_subject_file": "out/forum_130_smg_posts_by_subject.json",
+    "posts_markdown_file": "out/forum_130_smg_posts_by_subject.md"
+  },
+  "updated_utc": "2026-02-26T04:44:46.773851+00:00"
+}

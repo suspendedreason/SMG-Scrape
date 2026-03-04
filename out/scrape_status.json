@@ -1,0 +1,18 @@
+{
+  "current_phase": "error",
+  "forumid": "151",
+  "threads_source_file": "out/forum_151_thread_ids.txt",
+  "target_username": "SuperMechaGodzilla",
+  "target_user_id": null,
+  "threads_total": 8940,
+  "threads_completed": 3259,
+  "current_thread_index": 3260,
+  "current_thread_id": "1970092",
+  "last_completed_thread_index": 3259,
+  "last_completed_thread_id": "1969971",
+  "pages_scanned_total": 8768,
+  "supermechagodzilla_posts_found": 23686,
+  "last_error_message": "thread 1970092 page 1 request failed attempt 3: HTTPSConnectionPool(host='forums.somethingawful.com', port=443): Max retries exceeded with url: /showthread.php?threadid=1970092&pagenumber=1 (Caused by NameResolutionError(\"HTTPSConnection(host='forums.somethingawful.com', port=443): Failed to resolve 'forums.somethingawful.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "auth_method": "cookie",
+  "updated_utc": "2026-02-28T20:32:49.209727+00:00"
+}

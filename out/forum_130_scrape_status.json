@@ -1,0 +1,20 @@
+{
+  "current_phase": "done",
+  "forumid": "130",
+  "threads_source_file": "out/forum_130_thread_ids_complete.txt",
+  "target_username": "SuperMechaGodzilla",
+  "target_user_id": null,
+  "threads_total": 9781,
+  "threads_completed": 9781,
+  "current_thread_index": null,
+  "current_thread_id": null,
+  "last_completed_thread_index": 9781,
+  "last_completed_thread_id": "4106445",
+  "pages_scanned_total": 321298,
+  "supermechagodzilla_posts_found": 1047,
+  "auth_method": "cookie",
+  "posts_output_json": "out/forum_130_smg_posts.json",
+  "posts_output_by_subject_json": "out/forum_130_smg_posts_by_subject.json",
+  "posts_output_markdown": "out/forum_130_smg_posts_by_subject.md",
+  "updated_utc": "2026-03-02T17:34:06.122821+00:00"
+}

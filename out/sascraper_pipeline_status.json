@@ -1,0 +1,10 @@
+{
+  "phase": "scraping",
+  "total_threads": 1001,
+  "current_index": 2,
+  "current_thread_id": "2177344",
+  "last_completed_index": 1,
+  "last_completed_thread_id": "2116939",
+  "processed_threads_this_run": 1,
+  "updated_utc": "2026-02-23T18:07:54.051636+00:00"
+}

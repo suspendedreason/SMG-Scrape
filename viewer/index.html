@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SMG Thread Browser</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>SMG Thread Browser</h1>
+      <select id="forum-filter" aria-label="Filter by forum">
+        <option value="">All forums</option>
+      </select>
+      <input id="post-search" type="search" placeholder="Search all saved comments..." />
+      <label class="toggle-inline">
+        <input id="starred-only" type="checkbox" />
+        <span>Show only starred</span>
+      </label>
+      <div id="status-pill" class="status-pill">Loading...</div>
+    </header>
+    <div class="mobile-nav" aria-label="Mobile view toggle">
+      <button id="show-threads" class="mobile-nav-btn is-active" type="button">Threads</button>
+      <button id="show-comments" class="mobile-nav-btn" type="button">Comments</button>
+    </div>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="sidebar-head">
+          <h2>Threads</h2>
+          <select id="thread-sort" aria-label="Sort threads">
+            <option value="count">Sort: Comment count</option>
+            <option value="title">Sort: Title (A-Z)</option>
+            <option value="earliest">Sort: Earliest SMG comment</option>
+          </select>
+          <input id="thread-filter" type="search" placeholder="Filter threads..." />
+        </div>
+        <ul id="thread-list" class="thread-list"></ul>
+      </aside>
+
+      <section class="content">
+        <div id="thread-meta" class="thread-meta">
+          <h2>Select a thread</h2>
+          <p>Choose any thread on the left to view all SMG posts inside it.</p>
+        </div>
+        <div id="post-list" class="post-list"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
